@@ -133,6 +133,8 @@ Based on the PivotTable analysis:
 
 6. **Lowest Performing Month:** July records the lowest monthly sales at $3,008.72, followed by a recovery in August to $4,784.20.
 
+---
+
 ## Repository Structure
 
 ```text
@@ -143,6 +145,8 @@ food-sales-dashboard/
 ├── pivot_tables.png
 └── raw_data.png
 ```
+
+---
 
 ## Learning Outcomes
 
