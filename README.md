@@ -164,8 +164,8 @@ Through this project, I strengthened my understanding of:
 
 Aspiring Data Analyst | Excel | SQL | Power BI
 
-- GitHub: [Add your GitHub Profile URL](https://github.com/)
-- LinkedIn: [Add your LinkedIn Profile URL](https://www.linkedin.com/)
+- GitHub: https://github.com/shivamsharmasdr
+- LinkedIn: https://www.linkedin.com/in/shivam-sharma-data-analyst/
 
 ---
 
