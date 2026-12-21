@@ -144,21 +144,6 @@ food-sales-dashboard/
 └── raw_data.png
 ```
 
----
-
-## How to Use This Project
-
-1. Clone or download this repository.
-2. Open the Excel workbook using Microsoft Excel.
-3. Navigate to the Dashboard worksheet.
-4. Use the interactive slicers and timeline to filter the data.
-5. Explore the different charts and KPI metrics.
-6. Navigate to the PivotTable worksheet to understand the underlying analysis.
-
-**Note:** Microsoft Excel desktop is recommended for the best experience with PivotTables, PivotCharts, slicers, and timeline filters.
-
----
-
 ## Learning Outcomes
 
 Through this project, I strengthened my understanding of:
