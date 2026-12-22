@@ -164,7 +164,7 @@ Through this project, I strengthened my understanding of:
 
 ## Author
 
-** Shivam Sharma **
+**Shivam Sharma**
 
 Aspiring Data Analyst
 
