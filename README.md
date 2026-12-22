@@ -165,6 +165,7 @@ Through this project, I strengthened my understanding of:
 ## Author
 
 **Shivam Sharma**
+
 Aspiring Data Analyst
 
 - GitHub: https://github.com/shivamsharmasdr
