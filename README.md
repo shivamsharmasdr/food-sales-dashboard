@@ -165,8 +165,7 @@ Through this project, I strengthened my understanding of:
 ## Author
 
 **Shivam Sharma**
-
-Aspiring Data Analyst | Excel | SQL | Power BI
+Aspiring Data Analyst
 
 - GitHub: https://github.com/shivamsharmasdr
 - LinkedIn: https://www.linkedin.com/in/shivam-sharma-data-analyst/
